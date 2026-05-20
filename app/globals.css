@@ -1,0 +1,73 @@
+/* Self-hosted fonts via @fontsource - no internet needed */
+@import '@fontsource/baloo-2/400.css';
+@import '@fontsource/baloo-2/600.css';
+@import '@fontsource/baloo-2/700.css';
+@import '@fontsource/baloo-2/800.css';
+@import '@fontsource/nunito/400.css';
+@import '@fontsource/nunito/500.css';
+@import '@fontsource/nunito/600.css';
+@import '@fontsource/nunito/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  background-color: #F7F1E8;
+  color: #4A332D;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Baloo 2', cursive;
+}
+
+/* Paper card */
+.paper-card {
+  background: #fffdf8;
+  border: 1.5px solid rgba(74,51,45,0.11);
+  box-shadow: 3px 4px 0px rgba(74,51,45,0.07), 0 2px 14px rgba(74,51,45,0.05);
+}
+
+/* Steam */
+@keyframes steam1 {
+  0%   { opacity: 0; transform: translateY(0) scaleX(1); }
+  35%  { opacity: 0.5; }
+  100% { opacity: 0; transform: translateY(-48px) scaleX(0.8); }
+}
+@keyframes steam2 {
+  0%   { opacity: 0; transform: translateY(0); }
+  35%  { opacity: 0.4; }
+  100% { opacity: 0; transform: translateY(-38px) scaleX(1.2); }
+}
+.steam-1 { animation: steam1 3s ease-in-out infinite; }
+.steam-2 { animation: steam2 3s ease-in-out infinite 0.8s; }
+.steam-3 { animation: steam1 3s ease-in-out infinite 1.5s; }
+
+/* Leaf float */
+@keyframes leaf-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%       { transform: translateY(-14px) rotate(12deg); }
+}
+.leaf-float-1 { animation: leaf-float 5s ease-in-out infinite; }
+.leaf-float-2 { animation: leaf-float 7s ease-in-out infinite 1.2s; }
+.leaf-float-3 { animation: leaf-float 6s ease-in-out infinite 2.4s; }
+
+/* Badge float */
+@keyframes badge-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%       { transform: translateY(-8px) rotate(2deg); }
+}
+.badge-float   { animation: badge-float 3.5s ease-in-out infinite; }
+.badge-float-2 { animation: badge-float 4.5s ease-in-out infinite 0.6s; }
+.badge-float-3 { animation: badge-float 4s ease-in-out infinite 1.2s; }
+.badge-float-4 { animation: badge-float 5s ease-in-out infinite 1.8s; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #F7F1E8; }
+::-webkit-scrollbar-thumb { background: #B96A4A; border-radius: 10px; }
